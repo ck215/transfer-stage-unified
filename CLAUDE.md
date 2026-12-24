@@ -97,9 +97,9 @@ in Operate mode, before/after captures), `ui-auditor` (read-only, one design
 skill per agent, fixed finding format), `firmware-safety` (firmware that can move
 an axis or energize a coil: host simulation first via `dev/firmware_sim/`, every
 board compiled with zero warnings, never uploads). Fresh context, briefed by
-the lead (a brief may pick the model by task). Design skills in `~/.claude/skills`: `impeccable` (primary),
-`web-design-guidelines` (Web accessibility gate), `ui-ux-pro-max` (guideline
-lookups only; its design-system generator is off-target for this product).
+the lead (a brief may pick the model by task). Design skills: `impeccable` (primary) and `ui-ux-pro-max` (guideline
+lookups only; its design-system generator is off-target for this product) in
+`~/.claude/skills`; `design:accessibility-review` (Web accessibility gate) from the `design` plugin.
 
 ## Standing rules
 
